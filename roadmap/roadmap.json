@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "kind": "master-roadmap",
+  "product": {
+    "id": "tesla-public-key",
+    "name": "Tesla Public Key",
+    "repository": "NicolaiTandrup/tesla-public-key"
+  },
+  "governance": {
+    "integration_owner": {
+      "role": "Product owner / existing project integration owner (no OR execution enrollment implied)",
+      "issue": 1
+    },
+    "control_issue": 1,
+    "decision_issue": 1,
+    "principles": [
+      "Product First",
+      "JTS First",
+      "Autonomy First",
+      "Simplicity First",
+      "Proportionate Security",
+      "One Roadmap · One Release Plan · One Integration Owner"
+    ],
+    "execution_policy": {
+      "mode": "sequential",
+      "max_active_workers": 1
+    },
+    "authority_statement": "Planning only. No active release, dispatch, development, merge, CI, deployment or publication authority. Existing repository acceptance and owner controls remain in effect."
+  },
+  "vision": "Host the public Tesla key without modifying key material or delivery behavior.",
+  "sources": {
+    "governance": "https://github.com/NicolaiTandrup/tesla-public-key/issues/1",
+    "repository": "https://github.com/NicolaiTandrup/tesla-public-key"
+  },
+  "generations": [
+    {
+      "id": "planning",
+      "title": "Product planning"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "no-release-planned",
+      "generation_id": "planning",
+      "title": "No release planned",
+      "objective": "Empty planning scaffold required by the v1.0 schema.",
+      "scope": [
+        "No approved milestone, feature, work item or release is recorded. Replace this placeholder through the owner planning process."
+      ],
+      "planned_state": "Deferred",
+      "dependencies": [],
+      "issue_refs": [
+        1
+      ],
+      "source_refs": [
+        "governance",
+        "repository"
+      ]
+    }
+  ],
+  "milestone_order": [
+    "no-release-planned"
+  ],
+  "active_release": null,
+  "constraints": [
+    "Do not infer a future release version, actual installation, progress or acceptance from planning data.",
+    "Risk-based targeted validation, evidence reuse and required wider release qualification remain separate. No extra hosted compute or automatic dispatch."
+  ]
+}
